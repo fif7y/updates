@@ -2,6 +2,7 @@
 
 Update feeds for fif7y's Mac apps, served by GitHub Pages.
 
-- Pliss (formerly Pelmet): https://fif7y.github.io/updates/pliss/appcast.xml
+- Dimble: https://fif7y.github.io/updates/dimble/appcast.xml
+- Dimble, the address the app itself reads (it was called Pliss when this feed started): https://fif7y.github.io/updates/pliss/appcast.xml
 
-The apps check these feeds through Sparkle. Don't rename or delete this repo, every installed copy reads from it.
+The two Dimble files are identical, and every release updates both. The apps check these feeds through Sparkle. Don't rename or delete this repo or the `pliss/` folder, every installed copy reads from them.
