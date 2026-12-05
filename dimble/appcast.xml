@@ -3,6 +3,45 @@
     <channel>
         <title>Nook</title>
         <item>
+            <title>1.1.0-beta.1</title>
+            <pubDate>Sat, 05 Dec 2026 17:30:01 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>1.1.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
+body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+h2{font-size:14px;font-weight:600;margin:16px 0 4px}
+h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+p{margin:0 0 8px}
+ul{margin:0 0 8px;padding-left:18px}
+li{margin:0 0 4px}
+li::marker{color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
+code{font:12px ui-monospace,monospace}
+.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.announce p:last-child{margin:0}
+.announce strong{color:var(--accent)}
+body>:first-child{margin-top:0}</style>
+<h3>New</h3>
+<ul><li><code>dimble://show-icon?icon=Tailscale</code> brings one icon out on its own (<a href="https://github.com/fif7y/dimble/issues/194">#194</a>, thanks @rebdeg). <code>dimble://open?icon=Tailscale&amp;key=…</code> opens its menu, as a click on it does. A click can switch things on or off, so <code>open</code> needs your link key from Settings › General › Links, and Dimble refuses it from a browser. An icon goes by its name or the id Get Menu Bar Layout prints.</li></ul>
+<h3>Changed</h3>
+<ul><li>The log says why the Row's pictures from the last launch didn't load or save (<a href="https://github.com/fif7y/dimble/issues/156">#156</a>, thanks @avocadoattack).</li></ul>
+<h3>Fixed</h3>
+<ul><li>An app's icon in Visible should show up when the app starts after Dimble, like Outlook's My Day (<a href="https://github.com/fif7y/dimble/issues/190">#190</a>, thanks @sre-gh). macOS holds back an icon it hasn't shown since the Mac started, and Dimble only let it through for icons in Hidden and Always Hidden.</li><li>In live mode, Control Center controls you pinned to the bar (Stage Manager, a Shortcuts collection) stay hidden when you reveal your icons. Settings lists them in Always Hidden as "Hidden by macOS".</li><li>A Live Activity's pill in live mode shouldn't stay stuck on its open look after you click it. A picture taken while its card opened came back after every reveal.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble-1.1.0-beta.1.dmg" length="6957134" type="application/octet-stream" sparkle:edSignature="t8DH2Fn8Cg/Byu8JwbVPx0/1gHlGpz1egBwNuGmrqVAOpkfAlgNg8K/ePzzk0zyQ2DF59F7klGfLuQA6sIMaAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble109-108.delta" sparkle:deltaFrom="108" length="571994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LU5VMqYHly9r3VHTxuPBDhIUIaFapV+IvoiuZw48lPF4PKsscxTJADr49TgCSbIBs1kU6QDLE3cS0kFIuCSXCw=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble109-107.delta" sparkle:deltaFrom="107" length="682434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LEh+aPPCwzhuFvSP/mXIbvh3f8ZX65XfWhLFpjc0OhfxLduJJXtw+xfKCPGU1sXvmdj60vp1TsZCBHz8FhZHBg=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble109-106.delta" sparkle:deltaFrom="106" length="689054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h6s3vfk6JUFh1HGLg3GRbJdznzFfrNSLxA/K1BUjQF7iT0VMG+KYDStdoKP2GP392xL9q9KmC2YaauWjTYSFDg=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble109-105.delta" sparkle:deltaFrom="105" length="805806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Kd8YBdIWYv/NNiaSMFA4qkjhu3f6DYNw4YETM9hbM85Hr6cjej5rc3nn7nE/23VZgNpCmilbHMSipJyimPyZAw=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.1/Dimble109-104.delta" sparkle:deltaFrom="104" length="841686" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k8k3cCUy8Gk6rY8FLyrFtGA8+DH2IdAtoPgSwQMmzm+QuBFdcGxCrx5HhLfb9gexkR9juruYlmDddOV+6twVCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Wed, 02 Dec 2026 12:55:59 -0500</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
