@@ -3,6 +3,43 @@
     <channel>
         <title>Nook</title>
         <item>
+            <title>1.2.0-beta.3</title>
+            <pubDate>Mon, 21 Dec 2026 16:38:08 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
+body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+h2{font-size:14px;font-weight:600;margin:16px 0 4px}
+h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+p{margin:0 0 8px}
+ul{margin:0 0 8px;padding-left:18px}
+li{margin:0 0 4px}
+li::marker{color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
+code{font:12px ui-monospace,monospace}
+.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.announce p:last-child{margin:0}
+.announce strong{color:var(--accent)}
+body>:first-child{margin-top:0}</style>
+<h3>Fixed</h3>
+<ul><li>Clicking a Live Activity pill, like the Accessibility one, while your hidden icons were out hid them again half a second later (<a href="https://github.com/fif7y/dimble/issues/226">#226</a>, thanks @spaceg00se-r). The pill's card closed with them. Dimble now checks where the pills are before it takes a click for one on the empty bar.</li><li>Apple's menu bar helpers you switched off in System Settings, like Weather, no longer show as closed apps in the Panel and the Row (<a href="https://github.com/fif7y/dimble/issues/227">#227</a>, thanks @devynosborne). Clicking that tile started the helper again and put it back on your bar.</li><li>An app with more than one menu bar icon, like BetterTouchTool, now gets a tile per icon in the Panel and the Row (<a href="https://github.com/fif7y/dimble/issues/216">#216</a>, thanks @rodalpho). A click opens that icon's menu. They used to share one tile, and the click could open the other icon's menu.</li><li>On macOS 27.4, some icons have no switch in System Settings › Menu Bar, like the Accessibility icon on some Macs (<a href="https://github.com/fif7y/dimble/issues/224">#224</a>, thanks @starryshmily). When one should be hidden, Dimble now covers it with a picture of the empty bar. This needs Screen Recording. Without it the icon stays, and the log says why.</li><li>⌘, and Settings… in Dimble's app menu opened a blank window. They now open Settings.</li></ul>
+<p>Known issues on macOS 27.4:</p>
+<ul><li>Dimble can't hide Live Activities, like Now Playing.</li><li>An app's icons hide and show together, and they take about a second to come back.</li><li>macOS's own icons, like Wi-Fi, Battery and the Input menu, stay on the menu bar.</li><li>An icon you never dragged can come back in a new spot.</li><li>We've tested it on macOS 27.3 by making it act as 27.4 does. If something's off on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> helps. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble-1.2.0-beta.3.dmg" length="7277617" type="application/octet-stream" sparkle:edSignature="UOoIZmgdj0kFGjhxGhUwL2aWsIGU8pUz5rNJ7b1c8bUGmaRiTDejO+MAlPbljaD4Mi/29XwniePa6LRvstBeDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-119.delta" sparkle:deltaFrom="119" length="680430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BFGTxnO+fw3s5Psj3j5Ix+x/YRGm6fgXPM87sIB8ghJUBk8cpb9GpLDteWMbbd3Y9ctUfJQIPFcH4flwrzP3Dw=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-118.delta" sparkle:deltaFrom="118" length="739138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Isfq/MOs2JXQOfpGQtgLeTmjkdwTWhevdG7uThzuzfrcXiGUDAyZxSp9ODEkdpvG74APPa2mic9ZUfhMul2hCA=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-117.delta" sparkle:deltaFrom="117" length="770730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HMjRo3FCShkms+JbjdO85dJxH7mi7XYi11h0DUvYr3GHjx78qQHsM+3FugYMusRBPvw2XroWzb5lQUbg77oaAg=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-116.delta" sparkle:deltaFrom="116" length="781846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p+BbQmrozOp/89R5c6igkdGp2/S5nriYiH1wmHLJqcM4J5E/qAEWUm+wXhFqULTGwh9YieRiQsG+TMjc/0P2Dg=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-115.delta" sparkle:deltaFrom="115" length="905374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RcVqQn+q0meaKOhWWk2Vxo94jowShJJcHwdrq9GKKeLDmgLXORlJgAzFldeTXBQsAsjtUk6f8JEGGS1RzLYPCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0-beta.2</title>
             <pubDate>Sun, 20 Dec 2026 09:17:42 -0500</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
@@ -78,45 +115,6 @@ body>:first-child{margin-top:0}</style>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.1/Dimble118-115.delta" sparkle:deltaFrom="115" length="707918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xROEO/59EKtDl9hUyrYR8yeQllC9/4YiYN8cNDjxA103QbH/DwQBX3NXjO+9YftB2ZbJMTEZcjdktyQmDl1iDg=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.1/Dimble118-114.delta" sparkle:deltaFrom="114" length="1286758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="d6QrjUm6y6sdFu5BvHgJQqjRLEaX0wuHVbQVWyDsdMbtwRtCjDl+DsWIKM5UbJvQ2tqRjaJ76WiY7nopsKv+AQ=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.1/Dimble118-113.delta" sparkle:deltaFrom="113" length="794354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eTwaOmKNZjAEk9IWfWXsJqe7kUeBMMj05G1KmLfihzDe6eZBoB/YPwE2tZLmqcJFsoK1Pedb3NZNUCSCsyzbAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.0-beta.8</title>
-            <pubDate>Thu, 17 Dec 2026 08:03:06 -0500</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>117</sparkle:version>
-            <sparkle:shortVersionString>1.1.0-beta.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
-@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
-body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
-h2{font-size:14px;font-weight:600;margin:16px 0 4px}
-h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
-p{margin:0 0 8px}
-ul{margin:0 0 8px;padding-left:18px}
-li{margin:0 0 4px}
-li::marker{color:var(--muted)}
-a{color:var(--accent);text-decoration:none}
-code{font:12px ui-monospace,monospace}
-.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
-.announce p:last-child{margin:0}
-.announce strong{color:var(--accent)}
-body>:first-child{margin-top:0}</style>
-<h3>Known issue</h3>
-<ul><li>On the first beta of macOS 27.4, Dimble still can't hide your icons (<a href="https://github.com/fif7y/dimble/issues/212">#212</a>, thanks @keenerz, @fontme and @sljzdotcom). If you count on Dimble, stay on 27.3 for now.</li></ul>
-<h3>Changed</h3>
-<ul><li>When macOS refuses to hide your icons, Dimble now writes the reason in its log. The first time, it also tries three simpler requests to see if one goes through. If you're on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> would help. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
-<h3>Fixed</h3>
-<ul><li>A wide gap could open between Dimble's icon and an icon that a rule keeps out, like Battery below 30%. It happened when a Live Activity came back after your icons hid. They now stay side by side.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble-1.1.0-beta.8.dmg" length="7153709" type="application/octet-stream" sparkle:edSignature="1MWOC0B7zih/VvYk12DswgzpP+W2P+08g1S0VJAS8gdaasinSCwRI+KK59qV483VFkAx/EkQrHNt3296uhAmAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble117-116.delta" sparkle:deltaFrom="116" length="392990" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3mFqK3rlFQ6Jz3S3RXc3QkzhCWcp7gmDBszyCTqTqKgC7xyHyz/qId9RZOFCbVhOCEIOvWZWSRY0HPzYmuNGDQ=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble117-115.delta" sparkle:deltaFrom="115" length="648018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lp7SYRrPTJmceHq/HuxjSAUIxPVLaoRGhpP2JYm20rn890QdCoGcmS7TKl4MJTVNQajWwuH6W5/2GV2d2LCzCA=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble117-114.delta" sparkle:deltaFrom="114" length="1256466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/pnaJ+KGS2C1UAvDWz2xFs3UBTT//2K6jKlhq610MptCczZGsctvdAXGbdvMH5INcFdJu9ZVZAvaFYLa4e1kDA=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble117-113.delta" sparkle:deltaFrom="113" length="746086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+IBikzP8vkFqcFlsD7NyZgVOyNb8U4REImFdk2j5aIg9YIvi1jpcTbjUpR3XmdgRHcayFPqm909gRte9Z5GKAQ=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.1.0-beta.8/Dimble117-112.delta" sparkle:deltaFrom="112" length="963842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ETUNpTUO2NG/aEk64cR28NrJMg56k342Gc+7FlY4Hnk1HCESDrrUIzTNHKfiCXJX5d7SNcijBNm5N2f2Ed4iAw=="/>
             </sparkle:deltas>
         </item>
         <item>
