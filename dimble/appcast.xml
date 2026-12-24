@@ -3,6 +3,47 @@
     <channel>
         <title>Nook</title>
         <item>
+            <title>1.2.0-beta.5</title>
+            <pubDate>Thu, 24 Dec 2026 10:02:24 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
+body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+h2{font-size:14px;font-weight:600;margin:16px 0 4px}
+h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+p{margin:0 0 8px}
+ul{margin:0 0 8px;padding-left:18px}
+li{margin:0 0 4px}
+li::marker{color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
+code{font:12px ui-monospace,monospace}
+.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.announce p:last-child{margin:0}
+.announce strong{color:var(--accent)}
+body>:first-child{margin-top:0}</style>
+<h3>New</h3>
+<ul><li><strong>Hide the camera and mic pill on macOS 27.3.</strong> Since 27.3, macOS shows a pill for as long as your camera or mic is on, and it stayed on the bar when Dimble hid your icons. Settings › Menu Bar › Live Activities now has a row for each (<a href="https://github.com/fif7y/dimble/issues/232">#232</a>, thanks @di11ard, and <a href="https://github.com/fif7y/dimble/issues/214">#214</a>, thanks @demdaysao). "Show while revealed" brings the pill out with your hidden icons. Turn the row off and it stays away then too, until you bring out Always Hidden. Both show by default.</li><li>macOS has one pill for the camera and mic, so the Camera setting is used whenever the camera is on.</li><li>macOS shows an orange dot when only the mic is on. It has none for the camera, so with the pill hidden, nothing from macOS in the menu bar tells you it's on. Dimble's own Camera &amp; mic icon takes the pill's place if you've turned it on.</li><li>Both settings need Show Live Activities and Screen Recording. The pill can still show briefly when the camera or mic starts.</li></ul>
+<h3>Changed</h3>
+<ul><li>In Settings › Menu Bar, Media controls keeps "While playing" on its row. Its other settings are now in a ••• menu next to it.</li></ul>
+<h3>Fixed</h3>
+<ul><li>With Dimble's icon off, Live Activities stayed hidden with your icons, an incoming call's included (<a href="https://github.com/fif7y/dimble/issues/229">#229</a>, thanks @ggmetsopolos). They're back on the bar. We haven't tried it with a real call yet, so tell us in <a href="https://github.com/fif7y/dimble/issues/229">#229</a> if one still doesn't show.</li><li>With the clock hidden, opening the Panel could spread your hidden icons across the bar for about a second (<a href="https://github.com/fif7y/dimble/issues/230">#230</a>, found and fixed by @Quentin-M).</li><li>An icon drawn taller than the others no longer stands out in the Panel and the Row (<a href="https://github.com/fif7y/dimble/issues/231">#231</a>, thanks @MC-PO). On a non-Retina display it keeps its size, because shrinking it there makes it blurry.</li><li>With a Live Activity up, a hover could leave a wide blank next to your hidden icons when one of them was behind macOS's «.</li><li>With Dimble's icon off, hovering part of the bar did nothing when a Visible icon, like Focus, sat among the Hidden ones.</li><li>The Apply button in Settings could come back after every click. It counted an icon macOS had dropped from the bar, or one of Dimble's own that came up on the wrong side of its neighbour.</li></ul>
+<p>Known issues on macOS 27.4:</p>
+<ul><li>Dimble can't hide Live Activities, like Now Playing.</li><li>An app's icons hide and show together, and they take about a second to come back.</li><li>macOS's own icons, like Wi-Fi, Battery and the Input menu, stay on the menu bar.</li><li>An icon you never dragged can come back in a new spot.</li><li>A covered icon leaves an empty gap where it sits.</li><li>We've tested it on macOS 27.3 by making it act as 27.4 does, and on one display. If something's off on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> helps. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble-1.2.0-beta.5.dmg" length="7339396" type="application/octet-stream" sparkle:edSignature="5po8dhfcAOtjbpot7+9k/ttOKDfZ5pf8uWJAeNnBGz2tm5Pt6gYH6pTs3I1FMBfp49mYl1CvXkVq05frEUaxCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble122-121.delta" sparkle:deltaFrom="121" length="695734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="McNCjhEV/6BSdlDUr1XyrodfkOwBh4VKK52s5eLg06s6JOCbWBnVW36FDeDIiFYrY2wxlYVFs6LB0kM5HARkBw=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble122-120.delta" sparkle:deltaFrom="120" length="712146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yVBPLqgEbK6skZGMv0U7/TVrw4wn4pXD2XwFdx+uza03MQUujPjFCb5ZlOUL+mQxELphOesizyGrxASbY9InDQ=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble122-119.delta" sparkle:deltaFrom="119" length="855638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zW/rXJvYcjXuf4vm0RuwSIDMsMOjxCgGVEa11a9ECdVEl7X1bSH6He1QhZqWbNgFDmljeq6qXaP4Mb2xuej7DQ=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble122-118.delta" sparkle:deltaFrom="118" length="905094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k23W2H+035PaTP/pnHU+NdeT3jMogDvDsHhkCCeLgWnVCLgdprM03ZtHmwtJj1NhDeoh22IxBinzcqtSvrF0BQ=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.5/Dimble122-117.delta" sparkle:deltaFrom="117" length="938666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Pag3dOHW5DgXBOGDGgYgzHtVegjclYFGxwDNnfLFs8IdQUKotBZE2Bo4Mq+PHyGwU/ANywIS3iRRYAmApgp/AA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0-beta.4</title>
             <pubDate>Tue, 22 Dec 2026 10:57:13 -0500</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
@@ -74,45 +115,6 @@ body>:first-child{margin-top:0}</style>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-117.delta" sparkle:deltaFrom="117" length="770730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HMjRo3FCShkms+JbjdO85dJxH7mi7XYi11h0DUvYr3GHjx78qQHsM+3FugYMusRBPvw2XroWzb5lQUbg77oaAg=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-116.delta" sparkle:deltaFrom="116" length="781846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p+BbQmrozOp/89R5c6igkdGp2/S5nriYiH1wmHLJqcM4J5E/qAEWUm+wXhFqULTGwh9YieRiQsG+TMjc/0P2Dg=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.3/Dimble120-115.delta" sparkle:deltaFrom="115" length="905374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RcVqQn+q0meaKOhWWk2Vxo94jowShJJcHwdrq9GKKeLDmgLXORlJgAzFldeTXBQsAsjtUk6f8JEGGS1RzLYPCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0-beta.2</title>
-            <pubDate>Sun, 20 Dec 2026 09:17:42 -0500</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>119</sparkle:version>
-            <sparkle:shortVersionString>1.2.0-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
-@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
-body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
-h2{font-size:14px;font-weight:600;margin:16px 0 4px}
-h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
-p{margin:0 0 8px}
-ul{margin:0 0 8px;padding-left:18px}
-li{margin:0 0 4px}
-li::marker{color:var(--muted)}
-a{color:var(--accent);text-decoration:none}
-code{font:12px ui-monospace,monospace}
-.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
-.announce p:last-child{margin:0}
-.announce strong{color:var(--accent)}
-body>:first-child{margin-top:0}</style>
-<h3>New</h3>
-<ul><li><strong>Asking for the Menu Bar permission on macOS 27.4.</strong> When macOS refuses to hide your icons the usual way, Dimble now asks for the permission it needs on screen (<a href="https://github.com/fif7y/dimble/issues/212">#212</a>). If you're setting up Dimble, the intro gets a "One more permission." step. If you already use Dimble and updated to 27.4, a small window opens by itself. Click "Allow Menu Bar Access", then Allow in the panel that opens. If you allowed it in beta.1, it carries over and you won't be asked again.</li></ul>
-<h3>Fixed</h3>
-<ul><li>On macOS 27.4, the Accessibility icon came back each time your screen locked (<a href="https://github.com/fif7y/dimble/issues/212">#212</a>, thanks @keenerz). It only went away about half a minute later, when Dimble switched all your hidden apps on and off again, which made them flash. Dimble now sends just that icon's switch again, three tries at most.</li><li>With nothing in Hidden and Show Live Activities on, Live Activities could disappear while Dimble ran, like a screen recording's Stop button or Remote Management (<a href="https://github.com/fif7y/dimble/issues/218">#218</a>, thanks @Edgecrusherr160). They now stay on the bar. While one is up, Now Playing, AirDrop and macOS's other extras show too.</li><li>Dimble could say an app's icons "Didn't fit" when there was plenty of room, if the app reports its icons wider than they are (<a href="https://github.com/fif7y/dimble/issues/225">#225</a>, thanks @devynosborne).</li><li>⌘-dragging Dimble's icon could move every Hidden icon into Always Hidden, and the clock into Visible, when the clock was in Always Hidden (<a href="https://github.com/fif7y/dimble/issues/225">#225</a>, thanks @devynosborne).</li><li>The panel that asks for the Menu Bar permission opened very wide. It now opens at its normal size.</li></ul>
-<p>Known issues on macOS 27.4:</p>
-<ul><li>On some Macs, System Settings › Menu Bar has no switch for the Accessibility icon, so Dimble can't hide it (<a href="https://github.com/fif7y/dimble/issues/224">#224</a>, thanks @starryshmily).</li><li>An app's icons hide and show together, and they take about a second to come back.</li><li>macOS's own icons, like Wi-Fi, Battery and the Input menu, stay on the menu bar.</li><li>An icon you never dragged can come back in a new spot.</li><li>We've tested it on macOS 27.3 by making it act as 27.4 does. If something's off on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> helps. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble-1.2.0-beta.2.dmg" length="7205778" type="application/octet-stream" sparkle:edSignature="vkwH7HG2rXTIvv+FGUli4/BTZEfHV6DLmv30wAx0AOc8rCIl4rGH/PE39ooTomgG1BDZ2zEWyqeilSRPCDWLBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble119-118.delta" sparkle:deltaFrom="118" length="541810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UC2YUhPK/cATBYqJSrQNnPqmSfbhyqKNnMLO79CisddVrLHKQHFZgxuNCuRB2ZgN2O2P/Mx4om4jKRAjzIOJBQ=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble119-117.delta" sparkle:deltaFrom="117" length="618338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ITAG6hegpC2lky4CWs88XomiMZOqeuyPsVAAF1QNZpcnaxBwkrMBM4Lgj2xzRx29OLCmxMZzj2lhioUsGirgAA=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble119-116.delta" sparkle:deltaFrom="116" length="625970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gdvEE3RyaWKvXKeiPu5fteCJ2E+hxwOeeXjA/P9SxX3ATjAQ94QniTmY6cwxNKkPA7EZeWwbWUIGCmY1R6t5Aw=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble119-115.delta" sparkle:deltaFrom="115" length="766930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ArCVWI3oD1/ykimlqiZyvf9GFDd8GhnyKq+fsvZQVnk3or2nekzc+cAmUOjnRr1f+YBEmMi2R6cGUKDwT887Cw=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.2/Dimble119-114.delta" sparkle:deltaFrom="114" length="1332930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bBiImHlYRF8UBqSKa8hmANtJPvx3AYz41PhSY+fkuZcRu0lnaqL1Og29f1WTgSHliEpSZym1blrnMEED8ijUCQ=="/>
             </sparkle:deltas>
         </item>
         <item>
