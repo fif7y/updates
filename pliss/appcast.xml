@@ -3,6 +3,43 @@
     <channel>
         <title>Nook</title>
         <item>
+            <title>1.2.0-beta.9</title>
+            <pubDate>Wed, 30 Dec 2026 13:13:29 -0500</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>126</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
+body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+h2{font-size:14px;font-weight:600;margin:16px 0 4px}
+h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+p{margin:0 0 8px}
+ul{margin:0 0 8px;padding-left:18px}
+li{margin:0 0 4px}
+li::marker{color:var(--muted)}
+a{color:var(--accent);text-decoration:none}
+code{font:12px ui-monospace,monospace}
+.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.announce p:last-child{margin:0}
+.announce strong{color:var(--accent)}
+body>:first-child{margin-top:0}</style>
+<h3>Fixed</h3>
+<ul><li>Notification Center stuttered as it slid in when you opened it from the clock. Dimble was changing the menu bar right as you clicked. Now it gets the bar ready when your pointer reaches the clock, so the panel slides in smoothly. If you click right away, the panel can start about half a second after your click. It needs Screen Recording, and for now it only works with one display.</li><li>The menu bar's shade under Notification Center now comes and goes with the panel. With more than one display, it used to show up before the panel slid in. Part of the bar could also stay lighter than the rest while the panel was open, or darker after you closed it. That happened next to a Live Activity too. I tested the Live Activity part on three displays, on macOS 27.3.</li><li>fn C opens Control Center right after you switch apps with a Live Activity up. Dimble was changing the menu bar at that moment, so Control Center flashed open and shut, or didn't open at all. It can still take a second or two then. Dimble also doesn't change the menu bar anymore when you switch to an app with no window open, like Finder. I tested both on one display, on macOS 27.3.</li><li>With a Live Activity up, an icon that kept changing its text, like BetterTouchTool's network speed, made Dimble use a lot of battery (<a href="https://github.com/fif7y/dimble/issues/236">#236</a>, thanks @openforfuture). Every change made Dimble read the whole bar again and take new pictures of your hidden icons. A change of text alone doesn't do that anymore. On my Mac, with an icon changing every 2 seconds and the Smooth reveal animation, I measured 638 mW before and 14 mW after. I tested it on one display, on macOS 27.3.</li><li>On a menu bar so full that Dimble's icon reached the middle of the screen, hovering never opened your hidden icons (<a href="https://github.com/fif7y/dimble/issues/239">#239</a>, thanks @fingers-piano). Dimble only listened for the hover from the middle of the screen to its icon, so there was no room left. It now listens on the 300 points left of its icon, up to the front app's menus and never over them. Displays with a notch work like before. I haven't tried it on a real full bar, only with a test switch that stands in for one, on one display, on macOS 27.3. If it still doesn't open for you, let me know on <a href="https://github.com/fif7y/dimble/issues/239">#239</a>.</li><li>With a Live Activity up, Dimble's Time Machine item never came out when a backup started, even with "Show when it matters" on (<a href="https://github.com/fif7y/dimble/issues/240">#240</a>, thanks @ggmetsopolos). The same went for the Focus item when a Focus turned on. Dimble shows a picture of your menu bar while a Live Activity is up, and it didn't take a new one when a backup started. Now the item shows up next to the « when the backup starts, and it's gone again when the backup ends. A timer that's counting down still stays hidden then. I tested Time Machine with a made-up backup, on three displays, on macOS 27.3. I haven't tested Focus.</li><li>With a Live Activity up, the pill next to the « could lose its right end for a moment when an icon changed width and pushed the « to the left (<a href="https://github.com/fif7y/dimble/issues/222">#222</a>, thanks @openforfuture). The pills now move in one step with the «. It's only part of what the report shows, so I'm still looking at the rest. I filmed it on one display, on macOS 27.3.</li></ul>
+<p>Known issues on macOS 27.4:</p>
+<ul><li>Dimble can't hide Live Activities, like Now Playing.</li><li>An app's icons hide and show together, and they take about a second to come back.</li><li>macOS's own icons, like Wi-Fi, Battery and the Input menu, stay on the menu bar.</li><li>An icon you never dragged can come back in a new spot.</li><li>A covered icon leaves an empty gap where it sits.</li><li>We've tested it on macOS 27.3 by making it act as 27.4 does, and on one display. If something's off on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> helps. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble-1.2.0-beta.9.dmg" length="7496850" type="application/octet-stream" sparkle:edSignature="fZkBePnHZEHlWRuO3Um4CvocAeN8yP3DxM9TCvzMzMTR0ptPkVyD72oAOhRNlv2P4SpJlzW3YqMtp9o0XBmbAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble126-125.delta" sparkle:deltaFrom="125" length="725630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bnUGu0SMW9n4JHS/azwnlRavQzfrecaJdO2z5vkbGfp09CqGzu51L4WNzxpKdK9VTFp69bgxFem6TUCQZzUzAw=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble126-124.delta" sparkle:deltaFrom="124" length="775750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pLppGxF3Dk09BWtSvH4sYqqDKgjDkT41PYwiYvf2JRm2YsHqaRmC9mePqC7CpBvS5ANr7s0wtzrr1bAkA4FuAA=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble126-123.delta" sparkle:deltaFrom="123" length="958674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vyjKQKR6BHqx+Piut0cbBQssv9jh2x2iDTkArCjuSMsClzAaebzuAESFsNT+qGZlT6y9pRImtVUBuVBtjq8WAA=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble126-122.delta" sparkle:deltaFrom="122" length="1054182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4gYUuE/yZR2V0B185bJW4ALIWWVs0Y/KHYEq3qvzIG2emmc9jtBBPImQoRZtDxkNM7BZsTUPvHTSns0Di/YLAg=="/>
+                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.9/Dimble126-121.delta" sparkle:deltaFrom="121" length="1167482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pR5OwMD8vIi2LavmvXGXsqwwEehqt7yKOeimfMSUlApRMH6CO3gYssSwcz1fqjV5aFRaDVIOJndbLZaXBwgmCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0-beta.8</title>
             <pubDate>Sun, 27 Dec 2026 19:30:45 -0500</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
@@ -77,43 +114,6 @@ body>:first-child{margin-top:0}</style>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.7/Dimble124-121.delta" sparkle:deltaFrom="121" length="1002262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="65Ig4x/CWjkH8BN5Zzo4E1+EADKfv2HbbgFFd/ldvql+jm+1vyNGnOQ3g1W40+xr2S+X47lEcOmPh6bZsPBIAg=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.7/Dimble124-120.delta" sparkle:deltaFrom="120" length="1013826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oL/USqLAtzeJXqwCAMWN4WxVvyIAR1xUNwhdHC9rFyb4OVLdP17bMIzrpX9RyFgrnsd7JmRA/v7rYfBVMuMKBg=="/>
                 <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.7/Dimble124-119.delta" sparkle:deltaFrom="119" length="1124294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BC1o6KSQkwLEPy6N/fY2jevXM0Nm1HMC781bgNp9m4lyHzFCoa01CmvNndPWSJu4l49JUBhBvRJo6rw4DM3pBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0-beta.6</title>
-            <pubDate>Thu, 24 Dec 2026 19:24:21 -0500</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/fif7y/dimble/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>123</sparkle:version>
-            <sparkle:shortVersionString>1.2.0-beta.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--accent:#6841ed;--tint:rgba(104,65,237,.09)}
-@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#98989f;--accent:#a28cf8;--tint:rgba(126,95,242,.2)}}
-body{margin:0;padding:12px 16px 14px;font:13px/1.45 -apple-system,system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
-h2{font-size:14px;font-weight:600;margin:16px 0 4px}
-h3{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
-p{margin:0 0 8px}
-ul{margin:0 0 8px;padding-left:18px}
-li{margin:0 0 4px}
-li::marker{color:var(--muted)}
-a{color:var(--accent);text-decoration:none}
-code{font:12px ui-monospace,monospace}
-.announce{background:var(--tint);border-radius:10px;padding:10px 12px;margin:0 0 12px}
-.announce p:last-child{margin:0}
-.announce strong{color:var(--accent)}
-body>:first-child{margin-top:0}</style>
-<h3>Fixed</h3>
-<ul><li>With three displays, Live Activities often took more than 10 seconds to come back to the bar. In our tests that went from 17 out of 42 times to 1 out of 53. The slowest one left took 14 seconds.</li><li>A new Live Activity also shows up sooner on every display. The slowest display used to take about 21 seconds and now takes about 10.</li><li>With a Live Activity up, a hover could wait up to 2 seconds before your hidden icons started coming out.</li><li>Clicking a Live Activity on your main display opened nothing when another display was the active one.</li><li>When you opened Dimble, it could take up to a minute to find a Live Activity that was already running. It now takes a second or two. The first time you open this version can still take about 10 seconds.</li></ul>
-<p>Known issues on macOS 27.4:</p>
-<ul><li>Dimble can't hide Live Activities, like Now Playing.</li><li>An app's icons hide and show together, and they take about a second to come back.</li><li>macOS's own icons, like Wi-Fi, Battery and the Input menu, stay on the menu bar.</li><li>An icon you never dragged can come back in a new spot.</li><li>A covered icon leaves an empty gap where it sits.</li><li>We've tested it on macOS 27.3 by making it act as 27.4 does, and on one display. If something's off on 27.4, adding your log to <a href="https://github.com/fif7y/dimble/issues/212">#212</a> helps. "Report an issue" in Settings › About shows you the file, dimble.log, in Finder.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble-1.2.0-beta.6.dmg" length="7348948" type="application/octet-stream" sparkle:edSignature="+KOy8c0zv3IKcRXvqtjiSo1yBChjXU2C80dY01TrESVm3Oy/MJ0Z6J8jxlV8fTjfzhRjfXkwyNnJcxEHr83rBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble123-122.delta" sparkle:deltaFrom="122" length="651206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xSvOP6DhyfcYOYJeSIuAGyyMzURPmNCyVeRM13Mk6W5BWbZtE3lnZot4/H59HSxfW9+mWtdl9oMGNEGaMG7MCQ=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble123-121.delta" sparkle:deltaFrom="121" length="825530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3JnSLqGF4i8JTOR/Rs0CIdnJTmAZJ8SC/bkTpo7zAWF+6BoQrk+APWUhN48GaoQg0nZay5fq2i2S2wVJuSeuBw=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble123-120.delta" sparkle:deltaFrom="120" length="841450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A6H39Dptv6T71jwPOVIvrrrXufCzsvP8zbKcu9Uasae0UfDiQzMWIfcdTmiqpu9TSXyht1cAswqJ5ySAC6/nBg=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble123-119.delta" sparkle:deltaFrom="119" length="966518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7lQkL1qUmbD6WQUT19AxbeA3lD7rCfm3HOKgjqhlI0/2qfcOlXEwp5FCYjYAUpYoMDOI/vD86OMmn2H2YiyHAQ=="/>
-                <enclosure url="https://github.com/fif7y/dimble/releases/download/v1.2.0-beta.6/Dimble123-118.delta" sparkle:deltaFrom="118" length="1013966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4Xi5Lt51k/N/qWGBgKU75jhaCl/UVZPe4uaxh2f0EYSiv/Hj+NHrnNbkVlNmwINXymb/k7wm0/78qLm8t65aAQ=="/>
             </sparkle:deltas>
         </item>
         <item>
